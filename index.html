@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONFIG MASTERY | 2026 HUB</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'neon-green': '#00ff41',
+                        'cyber-black': '#0a0a0a',
+                        'tech-panel': '#111111',
+                    },
+                    fontFamily: {
+                        'mono': ['"Fira Code"', 'monospace'],
+                        'cyber': ['"Orbitron"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        body { background-color: #0a0a0a; color: #e0e0e0; scroll-behavior: smooth; }
+        .scanlines::after {
+            content: " "; display: block; position: fixed; top: 0; left: 0; bottom: 0; right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            z-index: 100; background-size: 100% 2px, 3px 100%; pointer-events: none;
+        }
+        .nav-btn {
+            border: 1px solid rgba(0, 255, 65, 0.3);
+            transition: all 0.3s ease;
+            background: rgba(0, 0, 0, 0.6);
+        }
+        .nav-btn:hover {
+            border-color: #00ff41;
+            box-shadow: 0 0 15px rgba(0, 255, 65, 0.4);
+            color: #00ff41;
+            transform: translateY(-2px);
+        }
+        .module-card { border: 1px solid rgba(255, 255, 255, 0.05); transition: all 0.3s ease; }
+        .module-card:hover { border-color: #00ff41; background: rgba(0, 255, 65, 0.02); }
+        .glitch-text { text-shadow: 2px 0 #ff00c1, -2px 0 #00fff9; }
+    </style>
+</head>
+<body class="font-mono scanlines">
+
+    <nav class="fixed top-0 w-full z-50 bg-cyber-black/90 backdrop-blur-md border-b border-white/5 py-4 px-6">
+        <div class="max-w-6xl mx-auto flex flex-wrap justify-center md:justify-between items-center gap-4">
+            <div class="flex items-center gap-2">
+                <div class="h-2 w-2 bg-neon-green rounded-full animate-ping"></div>
+                <span class="font-cyber font-bold text-white tracking-tighter italic uppercase">Config.Lab</span>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-3">
+                <a href="https://t.me/+PaYSGcnGuFAwN2Nl" target="_blank" class="nav-btn px-4 py-2 rounded text-[10px] md:text-xs font-bold uppercase tracking-widest">
+                    📥 Download Tools
+                </a>
+                
+                <a href="https://t.me/addlist/5PEWowEl9eJmMDA9" target="_blank" class="nav-btn px-4 py-2 rounded text-[10px] md:text-xs font-bold uppercase tracking-widest">
+                    🌐 Join Community
+                </a>
+                
+                <a href="https://t.me/D4rkHax0r" target="_blank" class="nav-btn border-neon-green text-neon-green px-4 py-2 rounded text-[10px] md:text-xs font-bold uppercase tracking-widest">
+                    💬 Let's Talk
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="pt-48 pb-20 px-6 text-center max-w-5xl mx-auto">
+        <h1 class="text-4xl md:text-7xl font-cyber font-black mb-6 leading-none glitch-text italic uppercase">
+            Master Config <br>Making <span class="text-neon-green">2026</span>
+        </h1>
+        <p class="text-gray-400 text-sm md:text-lg max-w-2xl mx-auto mb-12 uppercase tracking-widest font-bold">
+            Automated Bypassing, CC Gates, and Advanced Scripting Blueprint.
+        </p>
+        <a href="https://nowpayments.io/payment/?iid=4365270673" target="_blank" class="bg-neon-green text-black font-black px-12 py-5 rounded hover:shadow-[0_0_20px_#00ff41] transition-all uppercase tracking-[0.2em] text-sm">
+            Enroll in Masterclass
+        </a>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 mb-32">
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            
+            <div class="module-card bg-tech-panel p-8 rounded relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 text-white/5 text-4xl font-black">01</div>
+                <h3 class="text-neon-green font-bold text-xl mb-4 border-b border-neon-green/20 pb-2 uppercase">The Basics</h3>
+                <ul class="space-y-3 text-xs text-gray-400">
+                    <li>[+] OpenBullet / SilverBullet A-Z</li>
+                    <li>[+] VPN/Gaming/Streaming Configs</li>
+                    <li>[+] Advanced Parsing & Multi-Post</li>
+                </ul>
+            </div>
+
+            <div class="module-card bg-tech-panel p-8 rounded relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 text-white/5 text-4xl font-black">02</div>
+                <h3 class="text-neon-green font-bold text-xl mb-4 border-b border-neon-green/20 pb-2 uppercase">Intermediate</h3>
+                <ul class="space-y-3 text-xs text-gray-400">
+                    <li>[+] APK & iOS Config Making</li>
+                    <li>[+] Windows Internal API</li>
+                    <li>[+] Burp Suite / HTTP Debugger</li>
+                </ul>
+            </div>
+
+            <div class="module-card bg-tech-panel p-8 rounded relative overflow-hidden border-neon-green/30">
+                <div class="absolute top-0 right-0 p-4 text-white/5 text-4xl font-black text-neon-green/10">03</div>
+                <h3 class="text-neon-green font-bold text-xl mb-4 border-b border-neon-green/20 pb-2 uppercase text-white">CC Gates</h3>
+                <ul class="space-y-3 text-xs text-gray-400">
+                    <li>[+] Stripe / Braintree / Adyen</li>
+                    <li>[+] 2D & 3D Gate Logic</li>
+                    <li>[+] External API Integrations</li>
+                </ul>
+            </div>
+
+            <div class="module-card bg-tech-panel p-8 rounded relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 text-white/5 text-4xl font-black">04</div>
+                <h3 class="text-neon-green font-bold text-xl mb-4 border-b border-neon-green/20 pb-2 uppercase">Bypassing</h3>
+                <ul class="space-y-3 text-xs text-gray-400">
+                    <li>[+] Cloudflare & AWS WAF Bypass</li>
+                    <li>[+] ReCaptcha v2/v3 & HCaptcha</li>
+                    <li>[+] JS & IronPython Scripting</li>
+                </ul>
+            </div>
+
+            <div class="module-card bg-tech-panel p-8 rounded relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 text-white/5 text-4xl font-black">05</div>
+                <h3 class="text-neon-green font-bold text-xl mb-4 border-b border-neon-green/20 pb-2 uppercase">Security</h3>
+                <ul class="space-y-3 text-xs text-gray-400">
+                    <li>[+] Virus & Stealer Detection</li>
+                    <li>[+] Config Locking & Encryption</li>
+                    <li>[+] Telegram API Hit Logs</li>
+                </ul>
+            </div>
+
+            <div class="module-card bg-tech-panel p-8 rounded relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 text-white/5 text-4xl font-black">06</div>
+                <h3 class="text-neon-green font-bold text-xl mb-4 border-b border-neon-green/20 pb-2 uppercase">Bonuses</h3>
+                <ul class="space-y-3 text-xs text-gray-400">
+                    <li>[+] Advanced Google Dorking</li>
+                    <li>[+] Fresh Combo Sourcing</li>
+                    <li>[+] Private Proxy Logic</li>
+                </ul>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-tech-panel border-t border-white/5 py-24 px-6 text-center">
+        <div class="max-w-2xl mx-auto">
+            <h2 class="text-3xl font-cyber mb-4 uppercase italic tracking-tighter">Ready to join the elite?</h2>
+            <p class="text-gray-500 mb-12 text-[10px] tracking-[0.3em] uppercase">Private Methods // 2026 Season Launch</p>
+            
+            <a href="https://nowpayments.io/payment/?iid=4365270673" 
+               target="_blank" 
+               class="bg-neon-green text-black font-black px-16 py-5 rounded group relative inline-block transition-all hover:shadow-[0_0_30px_#00ff41] uppercase tracking-widest text-lg">
+                Get Access Now
+            </a>
+            
+            <div class="mt-20 flex justify-center gap-8 text-gray-600">
+                <span class="text-xs uppercase tracking-widest">Secure Payments</span>
+                <span class="text-xs uppercase tracking-widest">Instant Delivery</span>
+                <span class="text-xs uppercase tracking-widest">Private Discord</span>
+            </div>
+            <p class="text-[10px] text-zinc-800 mt-12 font-mono uppercase tracking-[0.4em]">© 2026 CONFIG_LAB // ENCRYPTED ACCESS</p>
+        </div>
+    </footer>
+
+</body>
+</html>
